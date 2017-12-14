@@ -1,3 +1,3 @@
 Welcome to the IoT-Projects wiki!
 
-![Image](https://i.imgur.com/ywZGL9U.jpg)
+![Image](https://i.imgur.com/FH5OSy6.jpg)
